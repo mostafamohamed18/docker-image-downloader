@@ -1,0 +1,37 @@
+{
+  "name": "@mostafamohamed18/docker-image-downloader",
+  "version": "1.0.0",
+  "description": "A modern web application to download Docker images directly from Docker Hub and Chainguard registries without needing Docker installed.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "docker",
+    "image",
+    "downloader",
+    "download",
+    "container",
+    "registry",
+    "dockerhub",
+    "chainguard"
+  ],
+  "author": "Mostafa Mohamed Ali <mostafamhmdali9@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mostafamohamed18/docker-image-downloader.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mostafamohamed18/docker-image-downloader/issues"
+  },
+  "homepage": "https://github.com/mostafamohamed18/docker-image-downloader#readme",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {},
+  "publishConfig": {
+    "access": "public"
+  }
+}
