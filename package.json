@@ -1,6 +1,6 @@
 {
   "name": "@mostafamohamed18/docker-image-downloader",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A modern web application to download Docker images directly from Docker Hub and Chainguard registries without needing Docker installed.",
   "main": "server.js",
   "scripts": {
