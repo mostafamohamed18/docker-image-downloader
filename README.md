@@ -8,17 +8,16 @@ A modern web application to download Docker images directly from Docker Hub with
 
 ## Installation
 
-1. Open a terminal in this folder.
-2. Install dependencies:
+1. Install the package:
    ```bash
-   npm install
+   npm i @mostafamohamed18/docker-image-downloader
    ```
 
 ## Usage
 
-1. Start the server:
+1. Run the package:
    ```bash
-   npm start
+   node -e "require('@mostafamohamed18/docker-image-downloader')"
    ```
 2. Open your browser and go to:
    [http://localhost:3000](http://localhost:3000)
